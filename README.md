@@ -104,10 +104,11 @@ Spectral rulesets for the provider's contracts.
 
 - [Mock Service Worker — jsonschema rules](https://apis.io/rules/mock-service-worker/mock-service-worker-jsonschema-spectral-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Mock Service Worker Authentication](https://apis.io/security/mock-service-worker/mock-service-worker-authentication/)
 - [Mock Service Worker Domain Security](https://apis.io/security/mock-service-worker/mock-service-worker-domain-security/)
 
 #### Plans and pricing (1)
@@ -139,18 +140,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 18.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 18.2** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 13.2 |
+| Contract quality | 15.7 |
 | Contract governance | 9.8 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 7.9 |
+| Access clarity | 8.5 |
 
-**Agent readiness 1.9** — human-only
+**Agent readiness 1.8** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -173,8 +174,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 4.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mock-service-worker/](https://apis.io/providers/mock-service-worker/).
 
