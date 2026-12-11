@@ -72,9 +72,10 @@ Mock Service Worker (MSW) is an industry-standard, open-source API mocking libra
 
 Everything profiled for Mock Service Worker is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mock-service-worker/](https://apis.io/providers/mock-service-worker/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [Mock Service Worker](https://apis.io/apis/mock-service-worker/msw/) — Mock Service Worker (MSW) is an open-source library for mocking REST, GraphQL, WebSocket, and Server-Sent Events APIs at the network level. It provides…
+- [Mock Service Worker API](https://apis.io/apis/mock-service-worker/mock-service-worker-api/) — Mock Service Worker API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-11); not the provider's own document.
 
 ### Published properties
 
@@ -86,10 +87,11 @@ GraphQL schemas.
 
 - [Mock Service Worker GraphQL API](https://apis.io/graphqls/mock-service-worker/mock-service-worker-graphql/)
 
-#### JSON Schema (1)
+#### JSON Schema (2)
 
 The data models the API reads and writes.
 
+- [GetUserResponse](https://apis.io/schemas/mock-service-worker/mock-service-worker-get-user-response/)
 - [Mock Service Worker Handler](https://apis.io/schemas/mock-service-worker/mock-service-worker-handler/)
 
 #### JSON-LD (1)
@@ -98,11 +100,12 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Mock Service Worker Context](https://apis.io/jsonld/mock-service-worker/mock-service-worker-context/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Mock Service Worker — jsonschema rules](https://apis.io/rules/mock-service-worker/mock-service-worker-jsonschema-spectral-rules/)
+- [Mock Service Worker API Rules](https://apis.io/rules/mock-service-worker/mock-service-worker-rules/)
 
 #### Security (2)
 
